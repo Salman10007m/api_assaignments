@@ -1,4 +1,4 @@
-const chunk = function (items, size) {
+const chunk = (items, size) => {
     return items.reduce((acc, value) => {
         if (acc.length !== 0 && acc.at(-1).length < size) {
             acc.at(-1).push(value);

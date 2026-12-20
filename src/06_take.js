@@ -1,5 +1,3 @@
-const take = function (items, count) {
-    return items.slice(0, count);
-};
+const take = (items, count) => items.slice(0, count);
 
 module.exports = { take };

@@ -1,4 +1,4 @@
-const orderBy = function (items, selectValue, direction = "asc") {
+const orderBy = (items, selectValue, direction = "asc") => {
     return items.toSorted((a, b) => {
         return direction === "desc"
             ? selectValue(b) - selectValue(a)

@@ -1,4 +1,4 @@
-const pick = function (object, keys) {
+const pick = (object, keys) => {
     return keys.reduce((acc, value) => {
         if (Object.hasOwn(object, value)) {
             return { ...acc, [value]: object[value] };
